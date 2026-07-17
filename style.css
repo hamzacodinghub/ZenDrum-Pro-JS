@@ -18,22 +18,22 @@ body {
 
 .card {
   background: rgba(255, 255, 255, 0.03);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 28px;
+  backdrop-filter: blur(1.25rem);
+  -webkit-backdrop-filter: blur(1.25rem);
+  border: 0.0625rem solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.75rem;
   padding: 3rem 2.5rem;
   width: 90%;
-  max-width: 650px;
+  max-width: 40.625rem;
   text-align: center;
-  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+  box-shadow: 0 1.5625rem 3.125rem -0.75rem rgba(0, 0, 0, 0.7);
 }
 
 .heading h1 {
   color: #ffffff;
   font-size: 2.5rem;
   font-weight: 700;
-  letter-spacing: -0.5px;
+  letter-spacing: -0.0313rem;
   margin-bottom: 0.5rem;
 }
 
@@ -46,7 +46,7 @@ body {
   color: #8fa095;
   font-size: 0.95rem;
   margin-bottom: 3rem;
-  letter-spacing: 0.2px;
+  letter-spacing: 0.0125rem;
 }
 
 .btn-container {
@@ -58,13 +58,13 @@ body {
 .mini-cards {
   flex: 1;
   background: rgba(0, 0, 0, 0.4);
-  border: 2px solid rgba(255, 255, 255, 0.05);
+  border: 0.125rem solid rgba(255, 255, 255, 0.05);
   color: #e2e8f0;
   padding: 2.5rem 1rem;
   font-size: 1.1rem;
   font-weight: 600;
-  letter-spacing: 1px;
-  border-radius: 18px;
+  letter-spacing: 0.0625rem;
+  border-radius: 1.125rem;
   cursor: pointer;
   transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
   display: flex;
@@ -77,9 +77,9 @@ body {
 .mini-cards:hover {
   background: rgba(16, 185, 129, 0.05);
   border-color: #10b981;
-  box-shadow: 0 0 20px rgba(16, 185, 129, 0.2);
+  box-shadow: 0 0 1.25rem rgba(16, 185, 129, 0.2);
   color: #ffffff;
-  transform: translateY(-2px);
+  transform: translateY(-0.125rem);
 }
 
 .mini-cards:active,
@@ -87,6 +87,6 @@ body {
   transform: scale(0.96);
   background: rgba(16, 185, 129, 0.2);
   border-color: #34d399;
-  box-shadow: 0 0 30px rgba(52, 211, 153, 0.4);
+  box-shadow: 0 0 1.875rem rgba(52, 211, 153, 0.4);
   color: #ffffff;
 }
